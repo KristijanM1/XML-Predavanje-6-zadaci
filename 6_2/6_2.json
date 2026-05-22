@@ -1,0 +1,53 @@
+{
+  "ime": "Petar",
+  "prezime": "Kovač",
+  "starost": 30,
+  "grad": "Zagreb",
+  "zaposlen": true,
+  "auti": [
+    {
+      "marka": "Ford",
+      "model": "Mustang",
+      "godina": 2018,
+      "boja": "crvena",
+      "registriran": true,
+      "cijena": 12000,
+      "kilometri": 90000,
+      "gorivo": "benzin",
+      "vlasnik_od": 2021
+    },
+    {
+      "marka": "BMW",
+      "model": "X1",
+      "godina": 2020,
+      "boja": "bijela",
+      "registriran": true,
+      "cijena": 30000,
+      "kilometri": 45000,
+      "gorivo": "dizel",
+      "vlasnik_od": 2022
+    },
+    {
+      "marka": "Fiat",
+      "model": "500",
+      "godina": 2015,
+      "boja": "plava",
+      "registriran": false,
+      "cijena": 6000,
+      "kilometri": 120000,
+      "gorivo": "benzin",
+      "vlasnik_od": 2019
+    },
+    {
+      "marka": "Volkswagen",
+      "model": "Golf 7",
+      "godina": 2016,
+      "boja": "siva",
+      "registriran": true,
+      "cijena": 18000,
+      "kilometri": 110000,
+      "gorivo": "dizel",
+      "vlasnik_od": 2020
+    }
+  ]
+}
